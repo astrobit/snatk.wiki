@@ -12,7 +12,7 @@ SuperNova Analysis ToolKit is a series of programs and libraries intended for us
 * autoconf
 * autoconf-archive
 
-#Installation
+# Installation
 * `libtoolize`
 * `aclocal`
 * `automake`
